@@ -1,0 +1,24 @@
+body{
+    font-family: arial;
+}
+
+img{
+    max-width: 100%;
+}
+
+p{
+    line-height: 2;
+}
+
+header{
+    background-image: url(./coffee-images-main/banner.jpg);
+    background-size: cover;
+    height: 300px;
+    text-align: center;
+    color: white;
+}
+
+.btn-more{
+    background-color: black;
+    color: white;
+}
